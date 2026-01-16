@@ -12,7 +12,7 @@ A mobile voting application built using Java for Android. This app allows users 
 ## Installation
 1. Clone the repository:
    ```bash
-     git clone https://github.com/Pranav-24006/voting-app.git
+     git clone https://github.com/noelregis718/Voting_app.git
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and install dependencies.
